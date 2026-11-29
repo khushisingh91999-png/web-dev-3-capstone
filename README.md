@@ -83,7 +83,7 @@ npm install
 Copy `.env.example` to `.env` and update the values:
 
 ```env
-PORT=5000
+PORT=3000
 MONGO_URI=mongodb+srv://YOUR_USER:YOUR_PASSWORD@YOUR_CLUSTER.mongodb.net/student_management
 JWT_SECRET=replace_this_with_a_long_random_secret
 JWT_EXPIRES_IN=1d
@@ -114,8 +114,8 @@ Change this password after your first login. The seed script does not overwrite 
 npm run dev
 ```
 
-Backend URL: `http://localhost:5000`  
-Health check: `http://localhost:5000/api/health`
+Backend URL: `http://localhost:3000`  
+Health check: `http://localhost:3000/api/health`
 
 ### 5. Configure and start the frontend
 
@@ -129,7 +129,7 @@ npm install
 Create `frontend/.env` using `.env.example`:
 
 ```env
-VITE_API_URL=http://localhost:5000/api
+VITE_API_URL=http://localhost:3000/api
 ```
 
 Then run:
@@ -157,8 +157,8 @@ Frontend URL: `http://localhost:5173`
 
 ### Application URLs
 - Frontend: `http://localhost:5173`
-- Backend API: `http://localhost:5000/api`
-- Health check: `http://localhost:5000/api/health`
+- Backend API: `http://localhost:3000/api`
+- Health check: `http://localhost:3000/api/health`
 
 ## D. Actors / User Roles
 
@@ -179,7 +179,7 @@ Frontend URL: `http://localhost:5173`
 
 ## E. Actor-Wise API Documentation
 
-**Base URL:** `http://localhost:5000/api`  
+**Base URL:** `http://localhost:3000/api`  
 For protected endpoints, send header: `Authorization: Bearer <JWT_TOKEN>`  
 Request and response examples below show the intended API contract. IDs must be replaced with actual MongoDB ObjectIds returned by your application.
 
@@ -248,7 +248,7 @@ Expected response (200):
 | GET | `/admin/dashboard` | Dashboard counts | Admin |
 | GET | `/admin/users` | List users | Admin |
 | POST | `/admin/users` | Create teacher/student | Admin |
-| GET | `/students` | Student directory | Admin |
+| GET | `/students` | Create a student record | Admin |
 | POST | `/courses` | Create course | Admin |
 | GET | `/courses` | List courses | Admin, Teacher, Student |
 | PUT | `/courses/:id` | Update course | Admin |
@@ -343,7 +343,6 @@ student-management-system-capstone/
 │   ├── models/
 │   ├── routes/
 │   ├── scripts/
-│   ├── .env.example
 │   ├── package.json
 │   └── server.js
 ├── frontend/
@@ -354,7 +353,7 @@ student-management-system-capstone/
 │   │   ├── services/
 │   │   ├── App.jsx
 │   │   └── main.jsx
-│   ├── .env.example
+│   ├── .env
 │   └── package.json
 └── README.md
 ```
@@ -384,10 +383,3 @@ student-management-system-capstone/
 - CSV/PDF reports.
 - Deployment and automated tests.
 
-## Contributors
-Add all team members' names, roles, and contributions here before submission.
-
-## License
-For academic and educational use.
-#   w e b - d e v - 3 - c a p s t o n e  
- 
