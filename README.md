@@ -67,7 +67,6 @@ The React frontend calls the Express REST API. Authentication returns a JWT. Pro
 ### 1. Clone or extract the project
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
 cd student-management-system-capstone
 ```
 
